@@ -5,7 +5,7 @@
 **Kota Abu Globe** adalah game aksi 3D berbasis web tempat pemain harus bertahan hidup dari serangan gelombang musuh di sebuah planet kecil berbentuk bola (*globe*).
 
 🎮 **Mainkan Langsung di Browser (HP & PC):**  
-👉 [https://github.io](https://github.io)
+👉 [https://muhammadpatihalzikri-bot.github.io/kota-abu-globe/](https://muhammadpatihalzikri-bot.github.io/kota-abu-globe/)
 
 📱 **Unduh Versi Android (APK):**  
 Buka menu [**Releases**](../../releases/latest) di halaman ini untuk mengunduh file `Kota-Abu-Globe.apk`.
