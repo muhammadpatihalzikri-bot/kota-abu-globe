@@ -1,5 +1,7 @@
 # 🌍 Kota Abu Globe
 
+![Tampilan Game Kota Abu Globe](image_53d910f8%20(1).jpg)
+
 **Kota Abu Globe** adalah game aksi 3D berbasis web tempat pemain harus bertahan hidup dari serangan gelombang musuh di sebuah planet kecil berbentuk bola (*globe*).
 
 🎮 **Mainkan Langsung di Browser (HP & PC):**  
