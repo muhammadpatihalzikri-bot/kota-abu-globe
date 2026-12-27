@@ -13,10 +13,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Siapkan Folder Game
+      - name: Siapkan Folder Game & Unduh Three.js Offline
         run: |
           mkdir -p www
           cp Kota_Abu_Bumi_Asli_v9.html www/index.html
+          curl -L https://cloudflare.com -o www/three.min.js
+          sed -i 's|https://[^"]*three[^"]*\.js|three.min.js|g' www/index.html
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -35,7 +37,7 @@ jobs:
           npm install @capacitor/core @capacitor/cli @capacitor/android
           npx cap init "Kota Abu Globe" "com.kotaabuglobe.game" --web-dir="www"
           npx cap add android
-          sed -i 's/android:name=".MainActivity"/android:name=".MainActivity" android:screenOrientation="landscape"/g' android/app/src/main/AndroidManifest.xml
+          sed -i 's/android:name=".MainActivity"/android:name=".MainActivity" android:screenOrientation="portrait"/g' android/app/src/main/AndroidManifest.xml
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
